@@ -1,0 +1,600 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+button {
+    border: none;
+}
+button:hover {
+    cursor: pointer;
+}
+
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 4rem;
+    width: 100%;
+    background-color: rgb(12, 12, 28);
+    padding: 1rem 12rem;
+    position: sticky;
+    top: 0rem;
+    z-index: 1;
+}
+.nav-bar svg {
+    color: white;
+}
+.nav-links {
+    padding-left: 7rem;
+}
+.nav-links a {
+    margin-right: 1rem;
+} 
+.nav-buttons .cta, .cta-2 {
+    background-color: white;
+    border-radius: 2rem;
+    font-size: large;
+    font-weight: lighter;
+    padding: 0.25rem 0.75rem;
+}
+.nav-buttons .cta-2 {
+    background-color: rgb(34, 34, 54);
+    color: white;
+}
+.nav-buttons .cta:hover {
+    background-color: rgb(203, 198, 198);
+}
+
+
+header {
+    background: url(dark.jpeg);
+    background-size: cover;
+}
+.hero-section {
+    display: flex;
+    color: white;
+    flex-direction: column;
+}
+.hero-section h1, p, form, .new, img {
+    margin: auto;
+}
+.hero-section .new {
+    background-color: #ffffff26;
+    color: white;
+    border: none;
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+    padding: 0.5rem 0.5rem;
+    border-radius: 2rem;
+}
+.hero-section .new .a {
+    background-color: rgb(49, 158, 49);
+    border-radius: 2rem;
+    padding: 0.15rem 0.5rem;
+    margin-right: 0.25rem;
+}
+.hero-section .new .b {
+    height: 1rem;
+    width: 1rem;
+    border-radius: 50%;
+    background-color: white;
+    color: black;
+    display: inline-block;
+    margin-left: 0.25rem;
+}
+.hero-section h1 {
+    font-size: 3.5rem;
+}
+.hero-section .last {
+    margin-bottom: 2rem;
+}
+.hero-section p {
+    line-height: 1.75rem;
+    font-size: 1.15rem;
+}
+.hero-section form {
+    margin-top: 2rem;
+    background-color: #ffffff26;
+    padding: 0.25rem 1rem;
+    height: 2.5rem;
+    width: 22rem;
+    border-radius: 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.hero-section input {
+    border: none;
+    background-color: transparent;
+    color: rgb(196, 196, 196)
+}
+.hero-section form button {
+    background-color: white;
+    color: black;
+    padding: 0.25rem 0.75rem;
+    border-radius: 3rem;
+}
+.hero-section form button:hover {
+    background-color: rgb(203, 198, 198);
+}
+.hero-section img {
+    margin-top: 5rem;
+    border-radius: 2rem 2rem 0 0;
+}
+
+
+.companies {
+    background-color: black;
+    padding: 4rem;
+}
+.logos {
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-columns: repeat(4, 1fr);
+    align-items: center;
+    justify-items: center;    
+    width: 64rem;
+    height: 9.75rem;
+    margin: auto;
+}
+.logos .a, .c, .d, .e, .f, .h {
+    color: white;
+}
+.logos .b {
+    color: #588AFB;
+}
+.logos .g {
+    color: #009CDE;
+}
+
+
+.intelligent-cards {
+    background-color: black;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding-top: 7rem;
+}
+.intelligent-cards h2, p, div {
+    margin: auto;
+}
+.intelligent-cards h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+}
+.intelligent-cards p {
+    opacity: 0.7;
+}
+.intelligent-cards > p {
+    line-height: 1.5rem;
+}
+.intelligent-cards .up {
+    color: #18E299;
+    font-size: smaller;
+    font-weight: 900;
+    margin-bottom: 1rem;
+}
+.cards {
+    display: flex;
+    margin-top: 3rem;
+}
+.cards h3 {
+    font-size: x-large;
+    font-weight: lighter;
+    margin-bottom: 1rem;
+}
+.cards .down {
+    line-height: 1.5rem;
+}
+.card-1, .card-2, .card-3 {
+    border: 0.5px solid rgb(58, 58, 58);
+    border-radius: 1rem;
+}
+.card-1, .card-2 {
+    width: 30rem;
+    height: 32.5rem;
+    padding: 2rem;
+    margin-left: 1.5rem;
+}
+.card-3 {
+    width: 61.5rem;
+    height: 40rem;
+    margin-top: 1.5rem;
+    margin-left: 16rem;
+    padding: 3rem;
+    margin-bottom: 8rem;
+}
+.card-3 p {
+    text-align: center;
+}
+.card-3 h3 {
+    text-align: center;
+    font-size: x-large;
+    font-weight: lighter;
+    margin-bottom: 1rem;
+}
+.card-3 .down {
+    line-height: 1.5rem;
+}
+.card-1 img {
+    width: 20rem;
+    margin-top: 3rem;
+    margin-left: 3.5rem;
+}
+.card-2 img {
+    width: 20rem;
+    margin-top: 9rem;
+    margin-left: 3.5rem;
+}
+.card-3 img {
+    width: 55rem;
+    margin-top: 3rem;
+}
+
+
+.features {
+    background-color: #151616;
+    color: white;
+    padding: 5rem 15rem 7rem;
+}
+.explore .up {
+    color: #18E299;
+    font-size: smaller;
+    font-weight: 500;
+    margin-bottom: 0.75rem;
+}
+.explore h2 {
+    font-size: 2.5rem;
+    margin-bottom: 0.75rem;
+}
+.explore .down {
+    opacity: 0.7;
+    display: inline-block;
+}
+.explore button {
+    background-color: white;
+    border-radius: 2rem;
+    font-size: large;
+    font-weight: lighter;
+    padding: 0.5rem 1rem;
+    margin-left: 12rem;
+    position: relative;
+    bottom: 1rem;
+}
+.explore button:hover {
+    background-color: rgb(203, 198, 198);
+}
+.middle {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 4rem;
+}
+.middle svg {
+    color: #18E299;
+    width: 2rem;
+    margin-bottom: 1.75rem;
+}
+.middle div {
+    margin: 0;
+}
+.middle h4 {
+    font-size: larger;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+.middle p {
+    opacity: 0.7;
+    line-height: 1.5rem;
+}
+.pic {
+    background-color: black;
+    background: url(https://www.mintlify.com/enterprise/anthropic.svg);
+    width: 63.875rem;
+    height: 32.5rem;
+    padding: 4rem;
+    border-radius: 2rem;
+    margin-top: 4rem;
+    margin-bottom: 3rem;
+}
+.pic .up {
+    font-size: smaller;
+    font-weight: 500;
+    margin-bottom: 1.5rem;
+}
+.pic h3 {
+    font-size: x-large;
+    font-weight: lighter;
+    margin-bottom: 2.75rem;
+}
+.pic span i {
+    font-size: smaller;
+}
+.pic .num {
+    margin-top: 8rem;
+    display: flex;
+}
+.num div {
+    margin: 0 4rem 0 0;
+}
+.num h2 {
+    font-size: 2.5rem;
+    font-weight: 100;
+    margin-bottom: 0.5rem;
+}
+.num p {
+    opacity: 0.7;
+    line-height: 1.5rem;
+}
+.anthro {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.anthro .b {
+    color: #545556;
+}
+.anthro .c {
+    color: #8A8B8B;
+}
+.anthro .d {
+    color: #8A8B8B;
+}
+.anthro .e {
+    color: #8A8B8B;
+}
+
+
+.customers {
+    background-color: black;
+    color: white;
+}
+.customers .top {
+    padding-top: 7rem;
+    padding-bottom: 3rem;
+    text-align: center;
+}
+.customers .up {
+    color: #18E299;
+    font-size: smaller;
+    font-weight: 500;
+    margin-bottom: 1rem;
+}
+.customers h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.customers .down {
+    opacity: 0.7;
+}
+.customers .bottom {
+    display: flex;
+    padding-left: 16rem;
+}
+.customers .icons {
+    text-align: center;
+    margin-top: 3rem;
+}
+.customers .bottom .p {
+    background: url(perplexity.png);
+    background-size: cover;
+    height: 70%;
+    border-radius: 1rem;
+    margin-bottom: 1.5rem;
+}
+.customers .bottom p {
+    line-height: 1.5rem;
+}
+.customers .bottom span:hover {
+    color: #18E299;
+    cursor: pointer;
+}
+.customers .bottom .x {
+    background: url(x.png);
+    background-size: cover;
+    height: 70%;
+    border-radius: 1rem;
+    margin-bottom: 1.5rem;
+}
+.customers .bottom .k {
+    background: url(kalshi.png);
+    background-size: cover;
+    height: 70%;
+    border-radius: 1rem;
+    margin-bottom: 1.5rem;
+    font-size: 3.5rem;
+    font-weight: 900;
+}
+.bottom > div {
+    width: 24.5rem;
+    height: 26rem;
+}
+.bottom p {
+    opacity: 0.7;
+    margin-bottom: 2rem;
+}
+.bottom span {
+    opacity: 0.7;
+    margin-bottom: 2rem;
+}
+.bottom span i {
+    font-size: smaller;
+}
+.bottom .p, .x, .k {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.icons button {
+    height: 1.5rem;
+    width: 1.5rem;
+    border-radius: 50%;
+    margin-right: 1rem;
+}
+.icons i {
+    font-size: 1.25rem;
+    color: black;
+}
+.icons .right {
+    background-color: rgb(255, 255, 255);
+}
+.icons .left {
+    background-color: #616365;
+}
+
+
+.docs {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding-top: 10rem;
+    padding-bottom: 8rem;
+    border-bottom: 0.5px solid rgb(58, 58, 58);;
+}
+.docs h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+.docs .up p {
+    opacity: 0.9;
+    margin-bottom: 3rem;
+}
+.docs button {
+    background-color: white;
+    border-radius: 2rem;
+    font-size: large;
+    font-weight: lighter;
+    padding: 0.5rem 1.5rem;
+    margin-right: 0.5rem;
+    margin-bottom: 5rem;
+}
+.docs button:hover {
+    background-color: rgb(203, 198, 198);
+}
+.docs .demo {
+    background-color: black;
+    color: white;
+    border: 1px solid gray;
+}
+.docs .demo:hover {
+    background-color: rgb(42, 39, 39);
+}
+.docs .down {
+    display: flex;
+    padding: 0 15rem;
+}
+.docs .down svg {
+    color: #18E299;
+    width: 2.5rem;
+    margin-bottom: 2rem;
+}
+.docs h4 {
+    font-size: 1.25rem;
+    font-weight: lighter;
+    margin-bottom: 0.5rem;
+}
+.docs .down p {
+    margin-bottom: 2rem;
+}
+.docs .down span {
+    color: #18E299;
+}
+.docs .down i {
+    font-size: smaller;
+}
+
+
+footer {
+    background-color: #151616;
+    color: white;
+    padding: 0 15rem;
+}
+footer .refs {
+    display: flex;
+    justify-content: space-around;
+    padding: 3rem 1rem;
+    border: 0.5px solid rgb(58, 58, 58);
+    border-top: none;
+}
+footer .refs a:hover {
+    text-decoration: underline;
+}
+footer ul {
+    list-style: none;
+}
+footer li {
+    margin-bottom: 1rem;
+    font-size: 0.9rem;
+}
+footer .first {
+    opacity: 0.4;
+}
+.social-media {
+    display: flex;
+    justify-content: space-between;
+    padding: 4rem 3rem 2rem;
+    border: 0.5px solid rgb(58, 58, 58);
+    border-top: none;
+}
+.social-media svg {
+    color: white;
+}
+.social-media div {
+    margin: 0;
+}
+.social-media i {
+    font-size: x-large;
+    opacity: 0.5;
+    padding-left: 0.5rem;
+}
+.social-media i:hover {
+    opacity: 1;
+}
+.refs > div {
+    margin: 0;
+}
+.symbol {
+    padding: 1rem;
+    border: 0.5px solid rgb(58, 58, 58);
+    border-top: none;
+    display: flex;
+    align-items: center;
+}
+.symbol img {
+    width: 5rem;
+    margin: 0;
+}
+.symbol span {
+    padding-left: 1.5rem;
+    padding-right: 0.5rem;
+    font-size: 0.9rem;
+}
+.copyright {
+    display: flex;
+    justify-content: space-between;
+    padding: 2.5rem 3rem 6rem;
+    border: 0.5px solid rgb(58, 58, 58);
+    border-top: none;
+    border-bottom: none;
+}
+.copyright svg {
+    width: 1rem;
+}
+.copyright button {
+    padding: 0.25rem 0.75rem;
+    display: flex;
+    align-items: center;
+    border-radius: 1rem;
+}
+.copyright button .a {
+    color: #18E299;
+}
+.copyright span {
+    opacity: 0.5;
+}
