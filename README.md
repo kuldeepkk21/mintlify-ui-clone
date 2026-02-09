@@ -1,3 +1,8 @@
+**mportant Point -**
+
+- Please open it on full screen otherwise it don't show clearly as webpage is not responsive
+- Color may vary a little bit from browser to browser, i created as per firefox
+
 These sections are created :
 
 **1. Top Navigation Bar**
